@@ -1,0 +1,1 @@
+print("Hola mundo, soy Valentin, tengo 19 y este es el inicio de algo grande...")
